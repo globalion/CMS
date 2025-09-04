@@ -1,0 +1,188 @@
+.smarteditor-page {
+  padding: 24px 0 0 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.smarteditor-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  border: 1px solid #eee;
+  padding: 22px 24px 18px 24px;
+  width: 100%;
+  max-width: none;
+}
+
+.smarteditor-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.smarteditor-subtitle {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.smarteditor-guide {
+  background: #fffbe6;
+  border: 1px solid #ffe58f;
+  border-radius: 7px;
+  padding: 14px 18px 10px 18px;
+  margin-bottom: 18px;
+  font-size: 0.98rem;
+}
+
+.smarteditor-guide-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.smarteditor-guide ul {
+  margin: 0 0 0 18px;
+  padding: 0;
+}
+
+.smarteditor-toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.smarteditor-btn {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #222;
+  cursor: pointer;
+  transition: background 0.18s, border 0.18s;
+}
+
+.smarteditor-btn:hover {
+  background: #e0e7ff;
+  border-color: #2563eb;
+}
+
+.smarteditor-toggle-group {
+  margin-left: auto;
+  display: flex;
+  gap: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background: #f3f4f6;
+}
+
+.smarteditor-toggle {
+  background: none;
+  border: none;
+  padding: 7px 18px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #222;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.smarteditor-toggle.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.smarteditor-area-wrap {
+  margin-bottom: 8px;
+}
+
+.smarteditor-textarea {
+  width: 96%;
+  min-height: 120px;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  padding: 12px 14px;
+  font-size: 0.7rem;
+  font-family: inherit;
+  resize: vertical;
+  background: #fafbfc;
+  color: #222;
+  transition: border 0.18s;
+}
+
+.smarteditor-textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.smarteditor-preview {
+  min-height: 120px;
+  background: #fafbfc;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  padding: 12px 14px;
+  font-size: 1.05rem;
+  color: #222;
+  white-space: pre-wrap;
+}
+
+.smarteditor-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+.smarteditor-counts {
+  color: #888;
+  font-size: 0.97rem;
+}
+
+.smarteditor-save-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.smarteditor-save-btn:hover {
+  background: #1742a0;
+}
+
+@media (max-width: 800px) {
+  .smarteditor-card {
+    padding: 16px 6px 12px 6px;
+  }
+}
+
+@media (max-width: 600px) {
+  .smarteditor-card {
+    max-width: 100%;
+    padding: 8px 2px 8px 2px;
+  }
+
+  .smarteditor-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .smarteditor-toggle-group {
+    margin-left: 0;
+  }
+
+  .smarteditor-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+}
